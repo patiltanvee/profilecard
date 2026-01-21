@@ -19,20 +19,20 @@
         <div class="card-header">
            
             <div class="profile-pic">
-                <img class="my-image" src="image.png" alt="">
+                <img class="my-image" src="image.jpg" alt="image">
             </div>
         </div>
         
         
         <div class="card-body">
             
-            <marquee><h1 class="name">Sohan Rai</h1></marquee>
-            <p class="username">@sohanrrai &trade;</p>
+            <h1 class="name">TanveePatil</h1>
+            <p class="username">@tanvee&#9957;</p>
             
             
             <p class="bio">
-                💻 Full Stack Developer | 🎨 UI/UX Enthusiast | 
-                ☕ Coffee Lover | 🎮 Gamer
+                👩‍💻 Web Developer | 🤖 AI learner| 
+                📔 Reader | 🎗️ GDP & GDG member
             </p>
             
             
@@ -43,7 +43,7 @@
                 </div>
                 <div class="stat-item">
                     <div class="stat-number">543</div>
-                    <div class="stat-label">Following</div>
+                    <div class="stat-label">Friends</div>
                 </div>
                 <div class="stat-item">
                     <div class="stat-number">89</div>
@@ -54,17 +54,17 @@
             
             
             <div class="skills">
-                <span class="skill-tag">HTML</span>
-                <span class="skill-tag">CSS</span>
-                <span class="skill-tag">JavaScript</span>
-                <span class="skill-tag">React</span>
-                <span class="skill-tag">Python</span>
+                <a href="https://www.w3schools.com/html/"><span class="skill-tag" id="html">HTML</span></a>
+                <a href="https://www.w3schools.com/css/"><span class="skill-tag" id="css">CSS</span></a>
+                <a href="https://www.w3schools.com/js/"><span class="skill-tag" id="javascript">JavaScript</span></a>
+                <a href="https://react.dev/learn"><span class="skill-tag" id="react">React</span></a>
+                <a href="https://www.w3schools.com/python/"><span class="skill-tag" id="python">Python</span></a>
             </div>
             
             
             <div class="buttons">
                 <button class="btn btn-primary" id="followBtn">Follow</button>
-                <button class="btn btn-secondary" id="messageBtn"><a target="_blank" href="https://yahoo.com">Message</a></button>
+                <button class="btn btn-secondary" id="messageBtn"><a target="_blank" href="https://workspace.google.com/gmail/">Message</a></button>
             </div>
         </div>
     </div>
@@ -74,7 +74,8 @@
         
         const followBtn = document.getElementById('followBtn');
         const messageBtn = document.getElementById('messageBtn');
-        
+       
+
         followBtn.addEventListener('click', function() {
             if (followBtn.textContent === 'Follow') {
                 followBtn.textContent = 'Following ✓';
